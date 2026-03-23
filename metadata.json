@@ -1,0 +1,5 @@
+{
+  "name": "Quran English 2.2",
+  "description": "A beautiful, English-only Quran app with search, bookmarks, highlights, and offline data saving.",
+  "requestFramePermissions": ["geolocation"]
+}
